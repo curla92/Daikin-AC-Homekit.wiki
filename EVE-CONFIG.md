@@ -16,6 +16,7 @@
 # Setup
 
 **Actual Dev Type:**
+
 Shows device name;
 
 **Daikin Type:**
