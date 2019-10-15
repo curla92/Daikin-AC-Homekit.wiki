@@ -17,7 +17,7 @@
 
 **Actual Dev Type:**
 
-Shows device name;
+*Show device name;*
 
 **Daikin Type:**
 - *0/D216(ARC433B69);*
