@@ -15,11 +15,11 @@
 
 # Setup
 
-**Actual Daikin Type:**
+**Actual Daikin Model:**
 
 *Show Daikin model selected below;*
 
-**Daikin Type:**
+**Daikin Model:**
 - *0/D216(ARC433B69);*
 - *1/D160(ARC423A5);*
 
