@@ -15,9 +15,9 @@
 
 # Setup
 
-**Actual Dev Type:**
+**Actual Daikin Type:**
 
-*Show device name;*
+*Show Daikin model selected below;*
 
 **Daikin Type:**
 - *0/D216(ARC433B69);*
