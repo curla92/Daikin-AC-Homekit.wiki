@@ -20,8 +20,9 @@
 *Show Daikin model selected below;*
 
 **Daikin Model:**
-- *0/D216(ARC433B69);*
-- *1/D160(ARC423A5);*
+- *0/D ESP(ARC433**);*
+- *1/D 216(ARC433B69);*
+- *2/D 160(ARC423A5);*
 
 **Offset Temp:**
 
