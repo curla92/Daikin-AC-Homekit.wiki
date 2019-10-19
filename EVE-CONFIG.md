@@ -20,7 +20,7 @@
 *Show Daikin model selected below;*
 
 **Daikin Model:**
-- *0/D ESP(ARC433**);*
+- *0/D ESP(ARC433--);*
 - *1/D 216(ARC433B69);*
 - *2/D 160(ARC423A5);*
 
