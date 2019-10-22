@@ -1,5 +1,9 @@
 # Clima Features
 
+**Pin Connection**
+- *DHT22 --> 4;*
+- *IR SENDER --> 14;*
+
 **Fan Speed:**
 - *0(~~DEFAULT~~)/AUTO;*
 - *1/FAN1;*
