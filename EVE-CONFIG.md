@@ -25,8 +25,9 @@
 
 **Daikin Model:**
 - *0/D ESP(ARC433--);*
-- *1/D 216(ARC433B69);*
+- *1/D 160(ARC480A5);*
 - *2/D 160(ARC423A5);*
+- *3/D 216(ARC433B69);*
 
 **Offset Temp:**
 
